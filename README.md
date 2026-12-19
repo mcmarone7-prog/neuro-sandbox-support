@@ -39,8 +39,8 @@ Neuro Sandbox has no ads, tracking or analytics. We receive information from you
 
 ## Developer
 
-Michael C. Marone
+Neuro Sandbox LLC
 
 ## Copyright
 
-© 2026 Michael C. Marone. All Rights Reserved.
+© 2026 Neuro Sandbox LLC. All Rights Reserved.
