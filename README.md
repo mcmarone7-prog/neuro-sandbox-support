@@ -1,45 +1,46 @@
 # Neuro SandBox
 
-Neuro Sandbox allows users to construct small neural networks composed of excitatory and inhibitory neurons directly from their iOS device, connect them with weighted synapses, and observe how activity propagates through the network over time.
+Neuro Sandbox is an interactive neuroscience simulator for iPhone and iPad. Explore how single neurons fire, how networks of them behave, and how scientists record from and control them.
 
-The app focuses on emergent dynamics, showing how simple local rules can lead to stable activity, oscillations, or runaway excitation.
+All simulations run on your device.
 
-All simulation and visualization runs fully on-device.
+## Modes
 
-## Summary
-	•	Neurons are modeled using a rate-based framework
-	•	Firing rate is computed from a basal rate plus weighted excitatory and inhibitory drives
-	•	Synaptic inputs decay over time using adjustable decay constants
-	•	Optional Hebbian learning strengthens synapses when pre- and post-synaptic neurons fire within a short temporal window
-	•	Activity is clamped to prevent unbounded firing while still allowing runaway dynamics to emerge
+Version 3.0 has four modes, each with its own tutorial and in-depth guide:
 
-This design prioritizes conceptual clarity and real-time interaction over biological detail.
+- **Single Neuron:** explore ion channels, concentrations and spikes with the Hodgkin–Huxley model
+- **Neural Network:** connect excitatory and inhibitory neurons and watch activity spread, with optional Hebbian learning
+- **Electrophysiology:** patch a simulated neuron and record from it
+- **Optogenetics:** switch a neuron's spikes on and off with light
 
-## Features
-	•	Build and visualize neural networks interactively
-	•	Excitatory and inhibitory neuron types
-	•	Adjustable basal firing rates, synaptic weights, and decay parameters
-	•	Live firing rate visualization and temporal history plots
-	•	Optional Hebbian learning
-	•	Automatic detection and explanation of runaway network activity
-	•	Runs entirely on-device with no external dependencies
+Version 2.0 includes the neural network simulator only.
 
-## Intended Use
-	•	Educational demonstrations in neuroscience and computational neuroscience
-	•	Rapid intuition building for network dynamics
-	•	Exploring the effects of excitation–inhibition balance
-	•	Visualizing feedback loops and stability in small networks
+## Intended use
+
+Neuro Sandbox is for education only. It is not a medical device, does not provide medical advice, and is not intended for research or clinical use.
+
+## Subscriptions
+
+Version 3.0 requires a weekly, monthly or yearly subscription, billed through your Apple Account. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.
+
+- **Cancel or change plan:** on your device, open Settings, tap your name, then tap Subscriptions.
+- **Restore a purchase:** in the app, choose Restore Purchases on the subscription screen or in Settings.
+- **Request a refund:** visit [reportaproblem.apple.com](https://reportaproblem.apple.com).
+
+Use of the app is subject to [Apple's standard Terms of Use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
 ## Support
-For questions or feedback:  
-**Email:** neurosandbox.app@gmail.com
+
+For questions, bug reports or feedback, email [neurosandbox.app@gmail.com](mailto:neurosandbox.app@gmail.com). In version 3.0, you can also open Settings in the app and choose **Report Bugs or Feedback**.
 
 ## Privacy
-Neuro SandBox does not collect or store personal data.  
-All simulations run locally on your device.
+
+Neuro Sandbox has no ads, tracking or analytics. We receive information from you only if you choose to send us a message. Read the full [Privacy Policy](https://mcmarone7-prog.github.io/neuro-sandbox-support/privacy.html).
 
 ## Developer
+
 Michael C. Marone
 
 ## Copyright
+
 © 2026 Michael C. Marone. All Rights Reserved.
